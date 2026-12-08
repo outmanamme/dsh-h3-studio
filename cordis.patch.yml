@@ -1,0 +1,4 @@
+- insert:
+    - id: h3-studio
+      name: "dsh-h3-studio"
+      config: {}
