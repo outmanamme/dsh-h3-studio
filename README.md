@@ -61,3 +61,7 @@ node --input-type=module -e "import {qaVideo} from './lib/qa.js'; console.log(aw
 |---|---|
 | `H3_FFMPEG` | ffmpeg path; defaults to the local build |
 | `H3_QA_ALLOW_LOWRES=1` | let low-resolution film runs through |
+
+## Changelog
+
+- 2026-12-08: audit log moved outside the package; test-tier bundles pass the gate.
